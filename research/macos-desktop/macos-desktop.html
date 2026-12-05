@@ -902,7 +902,7 @@ const APP_META = {
   photos: { name: '照片', w: 820, h: 540, title: '图库' },
   notes: { name: '备忘录', w: 680, h: 470, title: '备忘录' },
   calculator: { name: '计算器', w: 296, h: 486, title: '计算器' },
-  terminal: { name: '终端', w: 660, h: 430, title: 'cedar — zsh — 80×24' },
+  terminal: { name: '终端', w: 660, h: 430, title: 'xxxx — zsh — 80×24' },
   settings: { name: '系统设置', w: 740, h: 520, title: '系统设置' },
   about: { name: '关于本机', w: 320, h: 420, title: '关于本机' },
   preview: { name: '预览', w: 470, h: 380, title: '预览' },
@@ -1452,7 +1452,7 @@ APP_BUILDERS.calculator = function (win, body) {
 APP_BUILDERS.terminal = function (win, body) {
   body.innerHTML = '<div class="term"></div>';
   const term = $('.term', body);
-  const PROMPT = '<span class="t-prompt"><span class="t-u">cedar</span><span class="t-h">@MacBook-Pro</span> <span class="t-p">~</span> <span class="t-w">%</span>&nbsp;</span>';
+  const PROMPT = '<span class="t-prompt"><span class="t-u">xxxx</span><span class="t-h">@MacBook-Pro</span> <span class="t-p">~</span> <span class="t-w">%</span>&nbsp;</span>';
   let history = [], hIdx = -1, cur = null;
   function push(html, cls) { const d = el('div', 'term-line' + (cls ? ' ' + cls : '')); d.innerHTML = html; term.appendChild(d); scrollBottom(); return d; }
   function scrollBottom() { term.scrollTop = term.scrollHeight; }
@@ -1469,19 +1469,19 @@ APP_BUILDERS.terminal = function (win, body) {
     '  .;loddo:\' loolloddol;.   ', ' cKMMMMMMMMMMNWMMMMMMMMMM0: ', '.KMMMMMMMMMMMMMMMMMMMMMMMWd.', 'XMMMMMMMMMMMMMMMMMMMMMMMX.  ',
     ';MMMMMMMMMMMMMMMMMMMMMMMM:  ', ':MMMMMMMMMMMMMMMMMMMMMMMM:  ', '.MMMMMMMMMMMMMMMMMMMMMMMMX. ', ' kMMMMMMMMMMMMMMMMMMMMMMMMWd.',
     ' .XMMMMMMMMMMMMMMMMMMMMMMMMMMk', ' .XMMMMMMMMMMMMMMMMMMMMMMMMK.', '   kMMMMMMMMMMMMMMMMMMMMMMd  ', '    ;KMMMMMMMWXXWMMMMMMMk.   ', '      .cooc,.    .,coo:.     '];
-  const INFO = ['cedar@MacBook-Pro', '-----------------', 'OS: macOS 演示版 27.0', 'Host: MacBook Pro (演示)', 'Kernel: Darwin 27.0.0',
+  const INFO = ['xxxx@MacBook-Pro', '-----------------', 'OS: macOS 演示版 27.0', 'Host: MacBook Pro (演示)', 'Kernel: Darwin 27.0.0',
     'Shell: zsh 5.9', 'Resolution: ' + innerWidth + 'x' + innerHeight, 'WM: Quartz Compositor (演示)', 'Terminal: HTML / CSS / JS 演示',
     'CPU: Apple M4 Pro (演示)', 'Memory: 32 GB', '', '色板: 系统蓝 #007AFF', '圆角: 统一窗口圆角 ≈ 11px', '材质: Liquid Glass (approximated)'];
   const CMDS = {
     help() { push('可用命令: help  ls  pwd  whoami  date  echo  open  cat  读我.txt  uname  neofetch  clear  sudo  exit', 'term-dim'); },
     ls() { push('桌面\t文稿\t下载\t图片\t应用程序', 'term-out'); },
-    pwd() { push('/Users/cedar', 'term-out'); },
-    whoami() { push('cedar', 'term-out'); },
+    pwd() { push('/Users/xxxx', 'term-out'); },
+    whoami() { push('xxxx', 'term-out'); },
     date() { push(new Date().toString(), 'term-out'); },
     uname() { push('Darwin MacBook-Pro.local 27.0.0 Darwin Kernel Version 27.0.0', 'term-out'); },
     echo(a) { push(a.join(' '), 'term-out'); },
     clear() { term.innerHTML = ''; },
-    sudo() { push('cedar 不在 sudoers 文件中。此事将被报告。', 'term-err'); },
+    sudo() { push('xxxx 不在 sudoers 文件中。此事将被报告。', 'term-err'); },
     exit() { closeWindow(win); },
     open(a) {
       const map = { '访达': 'finder', 'finder': 'finder', 'safari': 'safari', '照片': 'photos', '备忘录': 'notes', '计算器': 'calculator', '终端': 'terminal', '系统设置': 'settings' };
@@ -1665,7 +1665,7 @@ APP_BUILDERS.about = function (win, body) {
     '<h2>macOS 演示版</h2><div class="ver">版本 27.0（Golden Gate 风格还原）</div>' +
     '<div class="row"><span class="k">芯片</span><span>Apple M4 Pro（演示）</span></div>' +
     '<div class="row"><span class="k">内存</span><span>32 GB</span></div>' +
-    '<div class="row"><span class="k">序列号</span><span>C02CEDAR6017</span></div>' +
+    '<div class="row"><span class="k">序列号</span><span>C02xxxx6017</span></div>' +
     '<div class="row"><span class="k">实现</span><span>HTML / CSS / JavaScript</span></div></div>';
 };
 function openAboutWindow() { openApp('about'); }
